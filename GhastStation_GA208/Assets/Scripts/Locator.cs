@@ -36,14 +36,19 @@ public class Locator : MonoBehaviour
 
         PickUp = camera.GetComponent<PickupController>();
         Player = playerObj.GetComponent<PlayerScript>();
-        NPCInteract = NPC.GetComponent<Q_NPCInteract>();
+        
+        if(NPC != null)
+        {
+          NPCInteract = NPC.GetComponent<Q_NPCInteract>();  
+        }
+        
     }
 
     public virtual void QuestObjectScored(int pointsScored, string QuestType)
     {
         
         // Debug.Log("Objects in Zone - " + currentPoints);
-        objectCountUpdate.Invoke(pointsScored, QuestType);
+        objectCountUpdate?.Invoke(pointsScored, QuestType);
         Debug.Log(pointsScored + " " + QuestType);
 
     }
@@ -52,12 +57,12 @@ public class Locator : MonoBehaviour
     {
 
         Debug.Log("Locator Received Quest trigger input.");
-        newQuestStarted.Invoke(questObject, location);
+        newQuestStarted?.Invoke(questObject, location);
     }
 
     public virtual void finishQuest(string questName)
     {
         Debug.Log("Locator Recieved End quest Request");
-        questCompleted.Invoke(questName);
+        questCompleted?.Invoke(questName);
     }
 }
