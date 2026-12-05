@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 9054612028795482924}
   - component: {fileID: 8867286293904830221}
   - component: {fileID: -3853385600117045462}
+  - component: {fileID: 407096321001242933}
   m_Layer: 8
   m_Name: Frying_12
   m_TagString: RestockItem
@@ -140,3 +141,15 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.0028532846, y: 0.004731555, z: 0.0009346461}
   m_Center: {x: -0.0000001406879, y: 6.920529e-14, z: -0.00000090603135}
+--- !u!114 &407096321001242933
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8536665058041327847}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f9e5ce07303d1a46b38d1ce6f647105, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PhysObject

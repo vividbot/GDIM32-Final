@@ -15,6 +15,7 @@ TagManager:
   - PlungerItem
   - GrabbedRat
   - Canvas
+  - outOfBounds
   layers:
   - Default
   - TransparentFX
