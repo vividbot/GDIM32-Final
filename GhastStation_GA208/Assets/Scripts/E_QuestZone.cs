@@ -8,24 +8,13 @@ public class E_QuestZone : MonoBehaviour
     /// </summary>
     
     [SerializeField] string tagType;
-    [SerializeField] bool TrackExit;
+    [SerializeField] bool trackExit;
+    [SerializeField] bool trackEnter;
     [SerializeField] int scoreAmmount;
-    
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
 
     void OnTriggerEnter(Collider other)
     {
-        if (other.gameObject.CompareTag(tagType))
+        if (other.gameObject.CompareTag(tagType) && trackEnter == true)
         {
             // Debug.Log("Item Placed in zone");
             Locator.Instance.QuestObjectScored(scoreAmmount, tagType);
@@ -34,7 +23,8 @@ public class E_QuestZone : MonoBehaviour
     }
     void OnTriggerExit(Collider other)
     {
-        if (other.gameObject.CompareTag(tagType) && TrackExit == true)
+        Debug.Log("Object Removed from zone");
+        if (other.gameObject.CompareTag(tagType) && trackExit == true)
         {
             Debug.Log("Item Removed From Zone");
             Locator.Instance.QuestObjectScored(-scoreAmmount, tagType);
