@@ -70,7 +70,7 @@ public class PickupController : MonoBehaviour
             heldObjectRB.linearDamping = pickUpStiffness; //adds a bit of drag to the object 
             //heldObjectRB.constraints = RigidbodyConstraints.FreezeRotation; //freezes the rotation of the object.
 
-            heldObjectRB.transform.parent = holdArea;
+            //heldObjectRB.transform.parent = holdArea;
             heldObject = pickObject;
 
             if(pickObject.CompareTag("Rat")) 
@@ -89,7 +89,7 @@ public class PickupController : MonoBehaviour
         heldObjectRB.linearDamping = 1; 
         //heldObjectRB.constraints = RigidbodyConstraints.None;
 
-        heldObjectRB.transform.parent = null;
+       // heldObjectRB.transform.parent = null;
         heldObject = null;
     }
 
