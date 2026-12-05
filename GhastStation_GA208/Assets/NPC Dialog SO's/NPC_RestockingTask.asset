@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: NPC_RestockingTask
   m_EditorClassIdentifier: Assembly-CSharp::NPCDialog
   taskAssignedDialog:
-  - Hey, those shelves are like completely unstocked.
+  - Hey, those shelves near the front are like completely unstocked.
   - Went to grab my favorite bag of chips, only to be met with a box of them on the
     floor.
   - Do you expect me to BEND DOWN to grab them? What if I just had back surgery???
