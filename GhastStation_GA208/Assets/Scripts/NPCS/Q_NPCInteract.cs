@@ -67,6 +67,11 @@ public class Q_NPCInteract : MonoBehaviour
             withinRangeIndicator.SetActive(false);
         }
 
+        if(Vector3.Distance(transform.position, playerPosition) >= minTalkingDistance && ghostState == GhostTalkStates.Talking)
+        {
+            EndDialog();
+        }
+
     }
 
     public void PlayerInteract()

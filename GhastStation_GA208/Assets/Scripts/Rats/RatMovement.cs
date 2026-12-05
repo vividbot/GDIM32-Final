@@ -7,20 +7,21 @@ public enum RatStates
     Grabbed,
     Thrown,
 }
+
 public class RatMovement : MonoBehaviour
 {
     //State Machine
     [SerializeField] RatStates currentState;
-    private Rigidbody ratRB;
 
     private void Start()
     {
         Locator.Instance.PickUp.GrabbedRat += RatHasBeenGrabbed;
-        ratRB = GetComponent<Rigidbody>();
     }
 
     public void Update()
     {
+        UpdateAnimator();
+
         if (currentState == RatStates.Running)
         {
             GetComponent<SplineAnimate>().enabled = true;
@@ -29,7 +30,6 @@ public class RatMovement : MonoBehaviour
         {
             GetComponent<SplineAnimate>().enabled = false;
         }
-
     }
 
     public void RatHasBeenGrabbed()
@@ -37,6 +37,22 @@ public class RatMovement : MonoBehaviour
         if(gameObject.CompareTag("GrabbedRat"))
         {
             currentState = RatStates.Grabbed;
+        }
+    }
+
+    public void UpdateAnimator()
+    {
+        if(currentState == RatStates.Grabbed)
+        {
+            //set animator to grabbed or ragdoll
+        }
+        else if(currentState == RatStates.Running)
+        {
+            //set animator to running
+        }
+        else if (currentState == RatStates.Thrown)
+        {
+            //set animator to thrown or ragdoll
 
         }
     }
