@@ -41,15 +41,6 @@ public class RatMovement : MonoBehaviour
         }
     }
 
-    public void OnCollisionEnter(Collision other)
-    {
-        if(other.gameObject.CompareTag("Ground") && gameObject.CompareTag("GrabbedRat"))
-        {
-            currentState = RatStates.Running;
-            gameObject.tag = "Rat";
-        }
-    }
-
     //-Sjofn
 
 }
