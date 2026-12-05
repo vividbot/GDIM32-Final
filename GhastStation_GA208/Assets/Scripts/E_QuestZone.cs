@@ -23,10 +23,8 @@ public class E_QuestZone : MonoBehaviour
     }
     void OnTriggerExit(Collider other)
     {
-        Debug.Log("Object Removed from zone");
         if (other.gameObject.CompareTag(tagType) && trackExit == true)
         {
-            Debug.Log("Item Removed From Zone");
             Locator.Instance.QuestObjectScored(-scoreAmmount, tagType);
 
         }

@@ -68,9 +68,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d785701607beea9469e43666338b0984, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  TagType: RestockItem
-  TrackExit: 1
-  ScoreAmmount: 1
+  tagType: 
+  trackExit: 0
+  trackEnter: 0
+  scoreAmmount: 0
 --- !u!65 &2234373059260138434
 BoxCollider:
   m_ObjectHideFlags: 0
