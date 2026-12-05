@@ -7,6 +7,7 @@ public enum RatStates
     Grabbed,
     Thrown,
 }
+
 public class RatMovement : MonoBehaviour
 {
     //State Machine
@@ -30,6 +31,8 @@ public class RatMovement : MonoBehaviour
             GetComponent<SplineAnimate>().enabled = false;
         }
 
+        UpdateAnimator();
+
     }
 
     public void RatHasBeenGrabbed()
@@ -37,6 +40,24 @@ public class RatMovement : MonoBehaviour
         if(gameObject.CompareTag("GrabbedRat"))
         {
             currentState = RatStates.Grabbed;
+
+        }
+    }
+
+    public void UpdateAnimator()
+    {
+        if(currentState == RatStates.Grabbed)
+        {
+            //set animator to grabbed
+
+        }
+        else if(currentState == RatStates.Running)
+        {
+            //set animator to running
+        }
+        else if (currentState == RatStates.Thrown)
+        {
+            //set animator to thrown
 
         }
     }
