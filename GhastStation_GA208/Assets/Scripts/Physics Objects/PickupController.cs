@@ -21,6 +21,8 @@ public class PickupController : MonoBehaviour
     [SerializeField] private float pickUpRange = 0.5f;
     [SerializeField] private float pickUpForce = 100f;
     [SerializeField] private float pickUpStiffness = 20f; //higher the number, less bounciness. Lower the number, more bounciness. 
+    [SerializeField] private float rotationStiffness = 2f;
+
     [SerializeField] private float throwForce = 10f; 
 
     private void Update()
@@ -68,6 +70,7 @@ public class PickupController : MonoBehaviour
             heldObjectRB = pickObject.GetComponent<Rigidbody>(); //grabs held objects RB
             heldObjectRB.useGravity = false; //prevents held object from falling
             heldObjectRB.linearDamping = pickUpStiffness; //adds a bit of drag to the object 
+            heldObjectRB.angularDamping = rotationStiffness;
             //heldObjectRB.constraints = RigidbodyConstraints.FreezeRotation; //freezes the rotation of the object.
 
             //heldObjectRB.transform.parent = holdArea;
@@ -87,6 +90,8 @@ public class PickupController : MonoBehaviour
         //This basically undoes everything PickUpObject does. 
         heldObjectRB.useGravity = true;
         heldObjectRB.linearDamping = 1;
+        heldObjectRB.angularDamping = 0.05f;
+
         heldObjectRB.AddForce(Vector3.up * -1f);
 
        // heldObjectRB.transform.parent = null;
@@ -108,6 +113,8 @@ public class PickupController : MonoBehaviour
         heldObjectRB.AddForce(transform.forward * throwForce);
         heldObjectRB.useGravity = true;
         heldObjectRB.linearDamping = 1;
+        heldObjectRB.angularDamping = 0.05f;
+
         heldObject = null;    }
 
     //https://www.youtube.com/watch?v=6bFCQqabfzo Utilized this tutorial, though I edited it in terms of organization and some variables, also added the gizmo.
