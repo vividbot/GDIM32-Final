@@ -760,6 +760,6 @@ MonoBehaviour:
   targetScore: 6
   questName: 'Restocked Shelves '
   tagType: RestockItem
-  uiTextPreFab: {fileID: 7843272109967895798, guid: f15f1d37b9469ea4db2a7069c08bc4b1, type: 3}
+  uiTextPreFab: {fileID: 7843272109967895798, guid: a47039afce173344e8c0e6e0cac984d5, type: 3}
   questText: Items Restocked
   restockingItemstoSpawn: {fileID: 854213191435119099, guid: ab2c351ac1984184288c48a503bf9caa, type: 3}

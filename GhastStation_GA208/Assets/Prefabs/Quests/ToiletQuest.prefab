@@ -47,5 +47,5 @@ MonoBehaviour:
   targetScore: 5
   questName: Unclog Toilet
   tagType: PlungerItem
-  uiTextPreFab: {fileID: 7843272109967895798, guid: a47039afce173344e8c0e6e0cac984d5, type: 3}
+  uiTextPreFab: {fileID: 7843272109967895798, guid: dae9035e7e1da3f43abd43ccd633dc50, type: 3}
   questText: Times Plunged
