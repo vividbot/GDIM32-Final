@@ -86,8 +86,8 @@ public class PickupController : MonoBehaviour
     {
         //This basically undoes everything PickUpObject does. 
         heldObjectRB.useGravity = true;
-        heldObjectRB.linearDamping = 1; 
-        //heldObjectRB.constraints = RigidbodyConstraints.None;
+        heldObjectRB.linearDamping = 1;
+        heldObjectRB.AddForce(Vector3.up * -1f);
 
        // heldObjectRB.transform.parent = null;
         heldObject = null;
@@ -106,8 +106,9 @@ public class PickupController : MonoBehaviour
     void ThrowObject()
     {
         heldObjectRB.AddForce(transform.forward * throwForce);
-        DropObject();
-    }
+        heldObjectRB.useGravity = true;
+        heldObjectRB.linearDamping = 1;
+        heldObject = null;    }
 
     //https://www.youtube.com/watch?v=6bFCQqabfzo Utilized this tutorial, though I edited it in terms of organization and some variables, also added the gizmo.
     //gone thru and added comments explaining what the code does
