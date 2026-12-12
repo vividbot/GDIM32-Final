@@ -14,7 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NPCDialog
   taskAssignedDialog:
   - What are you still doing in the break room?? It's not your break yet, man.
-  - There's a customer waiting out by the counter. I think they need something. Why
-    don't you go talk to them, huh?
-  - Cough cough - doyourjob - cough cough.
+  - There is a family of rats in the storage room, employee.
+  - Can you... throw them out? Look, it's not a permanent solution, but if we let
+    a customer see them we're totally screwed.
+  - Just chuck those guys out the window. I believe in you.
   taskCompletedDialog: []
