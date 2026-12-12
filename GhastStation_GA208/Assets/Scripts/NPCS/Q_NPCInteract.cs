@@ -85,6 +85,7 @@ public class Q_NPCInteract : MonoBehaviour
         {
             UpdateLines();
             StartDialog();
+
             ghostState = GhostTalkStates.Talking;
 
             if (canGiveTask == true)
@@ -127,8 +128,8 @@ public class Q_NPCInteract : MonoBehaviour
 
     void EndDialog()
     {
-        dialogBox.SetActive(false);
         dialogText.text = string.Empty;
+        dialogBox.SetActive(false);
         ghostState = GhostTalkStates.NotTalking;
     }
 
