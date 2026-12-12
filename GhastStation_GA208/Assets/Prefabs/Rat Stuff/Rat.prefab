@@ -99,6 +99,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RatMovement
   currentState: 0
+  RatAnimator: {fileID: 4091799861766368041}
 --- !u!136 &2380337902740112924
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -191,6 +192,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 66b0f4594ef697f47ba3281c1f8eb61c, type: 3}
+--- !u!95 &4091799861766368041 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 1849834878300800428, guid: 66b0f4594ef697f47ba3281c1f8eb61c, type: 3}
+  m_PrefabInstance: {fileID: 2405785656319864453}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &5421648121867509485 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7664705947754786920, guid: 66b0f4594ef697f47ba3281c1f8eb61c, type: 3}
