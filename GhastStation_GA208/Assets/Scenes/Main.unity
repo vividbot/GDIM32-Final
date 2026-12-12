@@ -12089,16 +12089,16 @@ PrefabInstance:
       objectReference: {fileID: 671843660}
     - target: {fileID: 904548063559481853, guid: 3283b3d40bf11a54db5fb2355c01e7ea, type: 3}
       propertyPath: canGiveTask
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 904548063559481853, guid: 3283b3d40bf11a54db5fb2355c01e7ea, type: 3}
       propertyPath: questObject
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 6598785981524494018, guid: d7f3dabc622c1f842b5ecb204d36194a, type: 3}
     - target: {fileID: 904548063559481853, guid: 3283b3d40bf11a54db5fb2355c01e7ea, type: 3}
       propertyPath: questLocation
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 268469102}
     - target: {fileID: 904548063559481853, guid: 3283b3d40bf11a54db5fb2355c01e7ea, type: 3}
       propertyPath: lines.Array.size
       value: 2
