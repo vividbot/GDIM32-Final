@@ -12,6 +12,7 @@ public class RatMovement : MonoBehaviour
 {
     //State Machine
     [SerializeField] RatStates currentState;
+    [SerializeField] Animator RatAnimator;
 
     private void Start()
     {
@@ -37,6 +38,7 @@ public class RatMovement : MonoBehaviour
         if(gameObject.CompareTag("GrabbedRat"))
         {
             currentState = RatStates.Grabbed;
+            RatAnimator.SetBool("IsPickedUp", true);
         }
     }
 
