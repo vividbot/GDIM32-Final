@@ -15,12 +15,21 @@ public class Quest : MonoBehaviour
     protected TextMeshProUGUI uiText;
     [SerializeField] protected string questText;
     protected GameObject canvasParent;
+
+    [Header(" Audio ")]
+    [SerializeField] protected AudioClip taksStartedSFX;
+    protected AudioSource audioSource;
     public virtual void Start()
     {
         score = 0;
         Locator.Instance.objectCountUpdate += scoredPoint;
         UIStart();
+        audioSource = GetComponent<AudioSource>();
         Debug.Log("Starting Score" + score);
+        audioSource.PlayOneShot(taksStartedSFX);
+        
+        //Audio cues
+
     }
 
     // Update is called once per frame
@@ -61,6 +70,7 @@ public class Quest : MonoBehaviour
     }
     public virtual void OnDisable()
     {
+
         Locator.Instance.objectCountUpdate -= scoredPoint;
         UIStop();
 

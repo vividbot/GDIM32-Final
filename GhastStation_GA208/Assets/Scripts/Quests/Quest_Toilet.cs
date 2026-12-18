@@ -3,10 +3,12 @@ using UnityEngine;
 
 public class Quest_Toilet : Quest
 {
-
+    
     GameObject plungerPositon;
     UIFillScript UIScript;
-    [SerializeField] GameObject plungerUIPrefab;
+   [Header("Task Specific")] 
+   [SerializeField] GameObject plungerUIPrefab;
+   [SerializeField] AudioClip fartSfx;
     private GameObject plungerUI;
     public override void Start()
     {
@@ -28,6 +30,7 @@ public class Quest_Toilet : Quest
         if(tagType == tag && UIScript != null)
         {
             UIScript.Add(x);
+            audioSource.PlayOneShot(fartSfx);
         }
         else if (UIScript == null)
         {

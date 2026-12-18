@@ -9,6 +9,8 @@ public class E_QuestManager : MonoBehaviour
     [SerializeField] int questsToWin;
     [SerializeField] TextMeshProUGUI questListText;
     [SerializeField] GameObject shiftOverText;
+    [SerializeField] AudioSource audioSource;
+    [SerializeField] AudioClip endTaskSfx;
     
 
     List<string> questList = new List<string>();
@@ -39,6 +41,7 @@ public class E_QuestManager : MonoBehaviour
     }
     public void CompleteQuest(string questName)
     {
+        audioSource.PlayOneShot(endTaskSfx);
         questsCompleted += 1;
         // Debug.Log("You completed - " + questName);
         questList.Add(questName);

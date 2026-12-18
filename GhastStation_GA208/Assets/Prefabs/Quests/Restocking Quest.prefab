@@ -762,4 +762,6 @@ MonoBehaviour:
   tagType: RestockItem
   uiTextPreFab: {fileID: 7843272109967895798, guid: a47039afce173344e8c0e6e0cac984d5, type: 3}
   questText: Items Restocked
+  taksStartedSFX: {fileID: 8300000, guid: e677bdf95d71dd4468fc2ee98304ce6f, type: 3}
+  taskEndedSFX: {fileID: 8300000, guid: 94b71b3797814ae4ab000d28455cae75, type: 3}
   restockingItemstoSpawn: {fileID: 854213191435119099, guid: ab2c351ac1984184288c48a503bf9caa, type: 3}
