@@ -49,3 +49,5 @@ MonoBehaviour:
   tagType: PlungerItem
   uiTextPreFab: {fileID: 7843272109967895798, guid: dae9035e7e1da3f43abd43ccd633dc50, type: 3}
   questText: Times Plunged
+  uiFillScript: {fileID: 803854002332395243, guid: fbabee4b76052f648a9b39332bc3b9b0, type: 3}
+  plungerUIPrefab: {fileID: 5052154582464494586, guid: fbabee4b76052f648a9b39332bc3b9b0, type: 3}

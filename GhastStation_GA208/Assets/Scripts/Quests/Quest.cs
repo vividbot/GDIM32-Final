@@ -42,7 +42,10 @@ public class Quest : MonoBehaviour
         //Instantiates whatever UI Text or UI prefab is needed for each quest
         //Can Be overridden if there are specific things needed to be done (IE Plunger quest has some sort of health bar thing)
         canvasParent = GameObject.FindWithTag("Canvas");
-        uiText = Instantiate(uiTextPreFab, canvasParent.transform, false);
+        if(uiTextPreFab != null)
+        {
+            uiText = Instantiate(uiTextPreFab, canvasParent.transform, false);
+        }
         // Instantiate(uiText, canvasParent, false);
         uiText.text = questText + " " + score;
     }

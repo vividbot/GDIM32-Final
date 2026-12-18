@@ -19,8 +19,16 @@ public class PhysObject : MonoBehaviour
         if (other.CompareTag("outOfBounds"))
         {
             transform.position = orginLocation;
-            rb.linearVelocity = Vector3.zero;
-            rb.angularVelocity = Vector3.zero;
+            if (rb == null)
+            {
+                Debug.Log("RigidBody not found - Phys Object");
+            }
+            else
+            {
+                rb.linearVelocity = Vector3.zero;
+                rb.angularVelocity = Vector3.zero;
+            }
+
         }
     }
 }

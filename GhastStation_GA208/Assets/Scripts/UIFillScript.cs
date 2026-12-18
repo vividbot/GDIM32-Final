@@ -13,20 +13,11 @@ public class UIFillScript : MonoBehaviour
     void Start()
     {
         currentValue = 0;
-        fill.fillAmount = 1;
+        fill.fillAmount = 0;
     }
-
-    // Update is called once per frame
-    void Update()
-    {
-        if (Input.GetKeyDown("+"))
-        {
-            
-        }
-    }
-
     public void Add(int i)
     {
+        Debug.Log("Added Value to slider");
         currentValue += i;
 
         if(currentValue > maxValue)
@@ -35,9 +26,4 @@ public class UIFillScript : MonoBehaviour
         }
         fill.fillAmount = (float)currentValue / maxValue;
     }
-
-//     public void Deduct(int i)
-//     {
-        
-//     }
 }

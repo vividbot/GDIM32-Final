@@ -68,7 +68,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::E_QuestZone
   tagType: PlungerItem
-  TrackExit: 0
+  trackExit: 0
+  trackEnter: 1
   scoreAmmount: 1
 --- !u!1 &8169074413546789036
 GameObject:

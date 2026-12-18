@@ -110,10 +110,14 @@ public class PickupController : MonoBehaviour
 
     void ThrowObject()
     {
-        heldObjectRB.AddForce(transform.forward * throwForce);
-        heldObjectRB.useGravity = true;
-        heldObjectRB.linearDamping = 1;
-        heldObjectRB.angularDamping = 0.05f;
+        if(heldObjectRB != null)
+        {
+            heldObjectRB.AddForce(transform.forward * throwForce);
+            heldObjectRB.useGravity = true;
+            heldObjectRB.linearDamping = 1;
+            heldObjectRB.angularDamping = 0.05f;            
+        }
+
 
         heldObject = null;    }
 
