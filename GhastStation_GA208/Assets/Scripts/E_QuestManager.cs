@@ -14,7 +14,6 @@ public class E_QuestManager : MonoBehaviour
     List<string> questList = new List<string>();
     void Start()
     {
-
         questListText.text = "";
         questsCompleted = 0;
         Locator.Instance.newQuestStarted += TriggerQuest;
@@ -54,11 +53,7 @@ public class E_QuestManager : MonoBehaviour
         {
             Debug.Log("Your shift is over!");
             shiftOverText.SetActive(true);
+            
         }
-    }
-
-    public void StartGame()
-    {
-        SceneManager.LoadScene("Main");
     }
 }
