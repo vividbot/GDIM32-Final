@@ -55,8 +55,8 @@ Since MS2 I contributed a good chunk of the level design, asset implementation/s
 
 Overall, mostly pretty-fying our main gameplay scenes and making sure things look nice! :)
 
-### Team Member Name 2
-Put your individual final Devlog here.
+### Sean Elston
+Since MS2 I have continued to contribute to the quest and basic game logic. Additionally I implimented sound vfx into the quest system. I also developed a system to switch between multiple levels and main menu screens. Our menu screens use a very simple scene manager script attatched to the canvas in the scene. When the player clicks a button it switches to the next scene in the build order. This did mean that there was an individual menu scene after each level that was seperate from each menu screen. I think given some more time I would like to devlop a more efficent Level switching mechanic that allows for us to re use the same level menu so I dont need to make a duplicate of the same scene after each level. For the final implimentation of the quests I was able to add a custum UI to the Toilet Quest with a sliding bar showing the player how much of the task they had completed without using a number. on screen. Since It was a custom slider I was able to add a custom and fun looking UI that represented the task that was being completed. Finally while Level design was not my main focus I made some minor changes and had focus on finding bugs before our final build, Inluding removing areas with Z fighting, and changing paramters in each individual level making sure that the levels were fully able to be played through. 
 
 ## Open-Source Assets
 "Rat Animated" (https://skfb.ly/oEq7y) by Shintokin is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
