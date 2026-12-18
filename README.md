@@ -50,8 +50,11 @@ I think now that I have more experience building certain pieces of code I have a
 Put your group Devlog here.
 
 
-### Team Member Name 1
-Put your individual final Devlog here.
+### Sjofn Quist
+Since MS2 I contributed a good chunk of the level design, asset implementation/set dressing, UI implementation such as the Hand UI, the Dialog Box UI, The Title and Transition Scene UI, applying textures to these objects, and implementing some audio such as the background music and phsyics object pick up related sounds liked dropping, throwing, and grabbing items. Alongside this, I also handled the variation between levels, changing which NPCS assign tasks and the dialog they say and where they are in the scene. There wasn't a lot of coding outside of the animation support regarding the hands and adding code for the audio, which was all contained within a new HandAnimationManager class and the PickUpController class.
+
+Overall, mostly pretty-fying our main gameplay scenes and making sure things look nice! :)
+
 ### Team Member Name 2
 Put your individual final Devlog here.
 
