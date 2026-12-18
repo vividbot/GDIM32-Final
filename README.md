@@ -59,3 +59,19 @@ Put your individual final Devlog here.
 
 ## Open-Source Assets
 "Rat Animated" (https://skfb.ly/oEq7y) by Shintokin is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+PSX Assets - Convience Store essentials by PolyNomad (https://polynomad.itch.io/psx-convenience-store-assets-pack)
+
+Gas and Dash Free Modular Gas station Convience Store With interior - RetroStyle games (https://assetstore.unity.com/packages/3d/environments/gas-dash-free-modular-gas-)
+
+Paquete de modelos low poly estilo psx 2 by Elbolilloduro (https://elbolilloduro.itch.io/paquete-de-modelos-psx-3)
+
+​PSX Style Cars by GGBotNet (https://ggbot.itch.io/psx-style-cars)
+
+​Retro PSX Nature pack by Elegant Crow (https://elegantcrow.itch.io/retro-psx-nature-pack​)
+
+Tiny Textures by Screaming Brain Studios (https://screamingbrainstudios.itch.io/tiny-texture-pack​)
+
+Horror Texture Pack by Screaming Brain Studios -(https://screamingbrainstudios.itch.io/horror-texture-pack​)
+
+PSX Gas Station Starter Pack by Nickben12 (https://nickben12.itch.io/psx-gas-station-starter-pack​)
