@@ -3,10 +3,12 @@ using UnityEngine.SceneManagement;
 
 public class EndGameUIManager : MonoBehaviour
 {
+
+    private int CurrentSceneIndex = 1;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        CurrentSceneIndex += 1;
     }
 
     // Update is called once per frame
@@ -14,7 +16,7 @@ public class EndGameUIManager : MonoBehaviour
     {
         if (Input.GetKeyDown("x"))
         {
-            SceneManager.LoadScene("Main");
+            SceneManager.LoadScene(CurrentSceneIndex);
         }
     }
 }

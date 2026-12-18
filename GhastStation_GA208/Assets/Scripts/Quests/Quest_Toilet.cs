@@ -5,26 +5,31 @@ public class Quest_Toilet : Quest
 {
 
     GameObject plungerPositon;
-    UIFillScript UIFillScript;
+    UIFillScript UIScript;
     [SerializeField] GameObject plungerUIPrefab;
     private GameObject plungerUI;
     public override void Start()
     {
-        UIFillScript = GetComponent<UIFillScript>();
+    
         base.Start();
         Debug.Log("Toilet Quest is Active");
         plungerPositon = GameObject.Find("Plunger");
-        plungerPositon.transform.position = transform.position + new Vector3 (0, 1, 0);
+        plungerPositon.transform.position = transform.position + new Vector3 (0, 1, 0);    
+        UIScript = FindAnyObjectByType<UIFillScript>();
+        if(UIScript == null)
+        {
+            Debug.LogWarning("Plunger Ui Script not founds");
+        }
     }
     public override void scoredPoint(int x, string tag)
     {
         base.scoredPoint(x, tag);
         Debug.Log("Times Plunged: " + score);
-        if(tagType == tag && UIFillScript != null)
+        if(tagType == tag && UIScript != null)
         {
-            UIFillScript.Add(x);
+            UIScript.Add(x);
         }
-        else if (UIFillScript == null)
+        else if (UIScript == null)
         {
             Debug.Log("Ui script Null");
         }
@@ -40,6 +45,7 @@ public class Quest_Toilet : Quest
     public override void UIStart()
     {
         base.UIStart();
+        Destroy(uiText);
         if(plungerUIPrefab != null)
         {
             plungerUI = Instantiate(plungerUIPrefab, canvasParent.transform, false);

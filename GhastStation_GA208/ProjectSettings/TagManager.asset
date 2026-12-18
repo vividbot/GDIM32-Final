@@ -17,6 +17,7 @@ TagManager:
   - Canvas
   - outOfBounds
   - CounterItem
+  - PlungerUI
   layers:
   - Default
   - TransparentFX

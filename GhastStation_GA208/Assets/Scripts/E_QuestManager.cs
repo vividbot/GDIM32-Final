@@ -5,11 +5,6 @@ using UnityEngine.SceneManagement;
 
 public class E_QuestManager : MonoBehaviour
 {
-    
-
-    [SerializeField] private GameObject testQuest;
-    [SerializeField] private Transform  testQuestLocation;
-    public bool TriggerQuestInspector;
     int questsCompleted;
     [SerializeField] int questsToWin;
     [SerializeField] TextMeshProUGUI questListText;
@@ -28,10 +23,6 @@ public class E_QuestManager : MonoBehaviour
 
     void Update()
     {
-        if(TriggerQuestInspector == true)
-        {
-            TriggerQuest(testQuest, testQuestLocation);
-        }
         if(questsCompleted >= questsToWin && Input.GetKeyDown("x"))
         {
             // UnityEditor.EditorApplication.isPlaying = false;
@@ -64,5 +55,10 @@ public class E_QuestManager : MonoBehaviour
             Debug.Log("Your shift is over!");
             shiftOverText.SetActive(true);
         }
+    }
+
+    public void StartGame()
+    {
+        SceneManager.LoadScene("Main");
     }
 }
