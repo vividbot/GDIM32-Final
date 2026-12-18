@@ -156,7 +156,7 @@ public class Q_NPCInteract : MonoBehaviour
 
     void NPCTaskCompleted(string questName)
     {
-        if(questName == questAssigned)
+        if (questName == questAssigned)
         {
             taskCompleted = true;
         }

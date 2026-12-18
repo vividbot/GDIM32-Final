@@ -7,6 +7,9 @@ public class PickupController : MonoBehaviour
 
     public delegate void EmptyDelagate();
     public event EmptyDelagate GrabbedRat;
+    public event EmptyDelagate GrabbedObject;
+    public event EmptyDelagate DroppedObject;
+    public event EmptyDelagate ThrewObject;
 
     // layer mask
 
@@ -67,6 +70,7 @@ public class PickupController : MonoBehaviour
         if(pickObject.GetComponent<Rigidbody>())
         {
             //Debug.Log("Grabbed " + pickObject.name);
+            GrabbedObject?.Invoke();
             heldObjectRB = pickObject.GetComponent<Rigidbody>(); //grabs held objects RB
             heldObjectRB.useGravity = false; //prevents held object from falling
             heldObjectRB.linearDamping = pickUpStiffness; //adds a bit of drag to the object 
@@ -87,10 +91,13 @@ public class PickupController : MonoBehaviour
 
     void DropObject()
     {
-        //This basically undoes everything PickUpObject does. 
+        //This basically undoes everything PickUpObject does.
+        DroppedObject?.Invoke();
         heldObjectRB.useGravity = true;
         heldObjectRB.linearDamping = 1;
         heldObjectRB.angularDamping = 0.05f;
+
+
 
         heldObjectRB.AddForce(Vector3.up * -1f);
 
@@ -112,10 +119,11 @@ public class PickupController : MonoBehaviour
     {
         if(heldObjectRB != null)
         {
+            ThrewObject?.Invoke();
             heldObjectRB.AddForce(transform.forward * throwForce);
             heldObjectRB.useGravity = true;
             heldObjectRB.linearDamping = 1;
-            heldObjectRB.angularDamping = 0.05f;            
+            heldObjectRB.angularDamping = 0.05f;
         }
 
 

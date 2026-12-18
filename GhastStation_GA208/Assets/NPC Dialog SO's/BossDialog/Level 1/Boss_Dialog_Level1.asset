@@ -10,12 +10,13 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: cb324e35a236d544e8783639b106460f, type: 3}
-  m_Name: NPC_BossDialog
+  m_Name: Boss_Dialog_Level1
   m_EditorClassIdentifier: Assembly-CSharp::NPCDialog
   taskAssignedDialog:
-  - What are you still doing in the break room?? It's not your break yet, man.
-  - There is a family of rats in the storage room, employee.
-  - Can you... throw them out? Look, it's not a permanent solution, but if we let
-    a customer see them we're totally screwed.
-  - Just chuck those guys out the window. I believe in you.
+  - What are you still doing in the breakroom, man?
+  - You're not getting paid to loaf around in here doing... Whatever it is you do
+    in the breakroom.
+  - Look, I think there's a customer at the counter. You should go talk to them to
+    see what they need.
+  - Cough Cough - doyourjob - Cough Cough Cough
   taskCompletedDialog: []
