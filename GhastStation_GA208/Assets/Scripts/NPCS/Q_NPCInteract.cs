@@ -90,8 +90,8 @@ public class Q_NPCInteract : MonoBehaviour
 
             if (canGiveTask == true)
             {
-                Locator.Instance.TriggerQuest(questObject, questLocation);
                 QuestAssigned?.Invoke();
+                Locator.Instance.TriggerQuest(questObject, questLocation);
                 canGiveTask = false;
             }
 
