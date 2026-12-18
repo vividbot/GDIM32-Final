@@ -11053,6 +11053,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   questAssignedAudio: {fileID: 135111701}
+  grabbedObjectSound: {fileID: 0}
+  threwObjectSound: {fileID: 0}
+  droppedObjectsound: {fileID: 0}
 --- !u!4 &326631316
 Transform:
   m_ObjectHideFlags: 0
