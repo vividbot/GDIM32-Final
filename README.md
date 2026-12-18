@@ -54,24 +54,30 @@ Put your group Devlog here.
 Put your individual final Devlog here.
 ### Team Member Name 2
 Put your individual final Devlog here.
-### Team Member Name 3
-Put your individual final Devlog here.
 
 ## Open-Source Assets
 "Rat Animated" (https://skfb.ly/oEq7y) by Shintokin is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
-PSX Assets - Convience Store essentials by PolyNomad (https://polynomad.itch.io/psx-convenience-store-assets-pack)
+PSX Assets - Convience Store essentials by PolyNomad (https://polynomad.itch.io/psx-convenience-store-assets-pack) is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
-Gas and Dash Free Modular Gas station Convience Store With interior - RetroStyle games (https://assetstore.unity.com/packages/3d/environments/gas-dash-free-modular-gas-)
+Gas and Dash Free Modular Gas station Convience Store With interior - RetroStyle games (https://assetstore.unity.com/packages/3d/environments/gas-dash-free-modular-gas-) is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
-Paquete de modelos low poly estilo psx 2 by Elbolilloduro (https://elbolilloduro.itch.io/paquete-de-modelos-psx-3)
+Paquete de modelos low poly estilo psx 2 by Elbolilloduro (https://elbolilloduro.itch.io/paquete-de-modelos-psx-3) is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
-​PSX Style Cars by GGBotNet (https://ggbot.itch.io/psx-style-cars)
+​PSX Style Cars by GGBotNet (https://ggbot.itch.io/psx-style-cars) is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
-​Retro PSX Nature pack by Elegant Crow (https://elegantcrow.itch.io/retro-psx-nature-pack​)
+​Retro PSX Nature pack by Elegant Crow (https://elegantcrow.itch.io/retro-psx-nature-pack​) is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
-Tiny Textures by Screaming Brain Studios (https://screamingbrainstudios.itch.io/tiny-texture-pack​)
+Tiny Textures by Screaming Brain Studios (https://screamingbrainstudios.itch.io/tiny-texture-pack​) is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
-Horror Texture Pack by Screaming Brain Studios -(https://screamingbrainstudios.itch.io/horror-texture-pack​)
+Horror Texture Pack by Screaming Brain Studios -(https://screamingbrainstudios.itch.io/horror-texture-pack​) is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
-PSX Gas Station Starter Pack by Nickben12 (https://nickben12.itch.io/psx-gas-station-starter-pack​)
+PSX Gas Station Starter Pack by Nickben12 (https://nickben12.itch.io/psx-gas-station-starter-pack​) is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+RPG Audio by Kenney (https://kenney.nl/assets/rpg-audio) is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+Impact Sounds by Kenney (https://kenney.nl/assets/impact-sounds) is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+Chill Lofi Inspired by omfgdude (https://opengameart.org/content/chill-lofi-inspired) is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+Urban Shop by MintoDog (https://opengameart.org/content/urban-shop) is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
