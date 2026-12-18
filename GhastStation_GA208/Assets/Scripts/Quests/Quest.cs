@@ -45,13 +45,18 @@ public class Quest : MonoBehaviour
         if(uiTextPreFab != null)
         {
             uiText = Instantiate(uiTextPreFab, canvasParent.transform, false);
+            uiText.text = questText + " " + score;
         }
         // Instantiate(uiText, canvasParent, false);
-        uiText.text = questText + " " + score;
+  
     }
     public virtual void UIStop()
     {
-        Destroy(uiText);
+        if(uiText != null)
+        {
+            Destroy(uiText);            
+        }
+
         //Removes UI From Canvas once Task is complete and script is Disabled
     }
     public virtual void OnDisable()
