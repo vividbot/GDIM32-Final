@@ -126,7 +126,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d80103b94ad7fb14484651b07d1555f4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  maxValue: 5
+  maxValue: 8
   fill: {fileID: 6368700067628047748}
 --- !u!1 &7051335894307512520
 GameObject:

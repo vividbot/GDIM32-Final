@@ -12,13 +12,19 @@ EditorBuildSettings:
     path: Assets/Scenes/Level 1.unity
     guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
+    path: Assets/Scenes/ShiftOver 1.unity
+    guid: 202b8b97bdfc55b4fa798b1beff70128
+  - enabled: 1
     path: Assets/Scenes/Level 2.unity
     guid: 9f28d6a0355e8764fb97c578fb538980
+  - enabled: 1
+    path: Assets/Scenes/ShiftOver 2.unity
+    guid: f7b76fa3e5ecf2c4db28b5ef1507f89a
   - enabled: 1
     path: Assets/Scenes/Level 3.unity
     guid: 3a532dc8245a9af4f91c480c2fb7be99
   - enabled: 1
-    path: Assets/Scenes/EndScreen.unity
-    guid: 202b8b97bdfc55b4fa798b1beff70128
+    path: Assets/Scenes/ShiftOver 3.unity
+    guid: 378b9410876cb8642bd3470132d0d81a
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

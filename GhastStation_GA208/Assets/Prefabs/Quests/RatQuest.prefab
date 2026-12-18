@@ -120,9 +120,8 @@ MonoBehaviour:
   questName: Rat Removal
   tagType: GrabbedRat
   uiTextPreFab: {fileID: 7843272109967895798, guid: e5bac2cfae6ca634fa48831ee80fbc56, type: 3}
-  questText: 'Rats Removed :'
+  questText: 'Rats Left to remove: '
   taksStartedSFX: {fileID: 8300000, guid: e677bdf95d71dd4468fc2ee98304ce6f, type: 3}
-  taskEndedSFX: {fileID: 8300000, guid: 94b71b3797814ae4ab000d28455cae75, type: 3}
   ratQuantity: 2
 --- !u!1 &6659515453063754282
 GameObject:

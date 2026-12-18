@@ -27,7 +27,10 @@ public class E_QuestManager : MonoBehaviour
         if(questsCompleted >= questsToWin && Input.GetKeyDown("x"))
         {
             // UnityEditor.EditorApplication.isPlaying = false;
-            SceneManager.LoadScene("EndScreen");
+            if(SceneManager.GetActiveScene().buildIndex < SceneManager.sceneCountInBuildSettings - 1)
+            {
+                SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+            }
         }
     }
 
