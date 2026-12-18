@@ -13,15 +13,11 @@ MonoBehaviour:
   m_Name: HorseGuy_Gialog_Level2
   m_EditorClassIdentifier: Assembly-CSharp::NPCDialog
   taskAssignedDialog:
-  - You just can't get it right can you.
-  - Yesterday. I try to get my chips. And they are ON THE FLOOR.
-  - Today.
-  - Today the goddamn toilet wont flush.
-  - How am I supposed to do my ghostly business when I can't get a bag of chips or
-    take a piss at my favorite gas station.
-  - Please, go fix that.
+  - It happened again.
+  - My chips.
+  - Were on the floor.
+  - AGAIN.
+  - Please, fix this. I do not want to pull a muscle!!
   taskCompletedDialog:
-  - Hmmm....
-  - Okay... good. It's fixed. Good. Good.
-  - 'I''ll be back tomorrow pal. '
-  - This better stay consistent.
+  - GOSH!!!
+  - Thank you. Jeez. Now I can buy my chips in PEACE!!!
