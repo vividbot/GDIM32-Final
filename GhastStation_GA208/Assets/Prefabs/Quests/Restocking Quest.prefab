@@ -549,7 +549,6 @@ MeshRenderer:
   m_RendererPriority: 0
   m_Materials:
   - {fileID: 2100000, guid: 57709e998ac0c27439f65a46c4865917, type: 2}
-  - {fileID: 2100000, guid: 34e06bc7fb99b9242abdd2e7af433e4e, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -762,7 +761,7 @@ MonoBehaviour:
   targetScore: 8
   questName: 'Restocked Shelves '
   tagType: RestockItem
-  uiTextPreFab: {fileID: 7843272109967895798, guid: a47039afce173344e8c0e6e0cac984d5, type: 3}
+  uiTextPreFab: {fileID: 7843272109967895798, guid: f15f1d37b9469ea4db2a7069c08bc4b1, type: 3}
   questText: Items Restocked
   taksStartedSFX: {fileID: 8300000, guid: e677bdf95d71dd4468fc2ee98304ce6f, type: 3}
   restockingItemstoSpawn: {fileID: 854213191435119099, guid: ab2c351ac1984184288c48a503bf9caa, type: 3}
