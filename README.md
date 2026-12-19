@@ -47,8 +47,11 @@ I think now that I have more experience building certain pieces of code I have a
  
 ## Final Submission
 ### Group Devlog
-Put your group Devlog here.
+In our game we used state machines with the rats and NPCS, with the rats switching states depending on if they are running, grabbedd, or thrown. This then changes their animation and behavior, where their animation whill switch according to the state change and will stop following their spline animation. As for NPCS, they change state depending on if they are talking or not talking, cycling through dialog and responding to the Input button differently. Alongside this, if given the time, we can easily return and add animation support to the NPCS to differentiate visually when they are talking.
 
+We used Inheritance & Polymorphism with the tasks
+
+We used Model-View-Controller pattern throughout the project with the event system and singleton/locator in our project. We can separate systems, such as the PickUpController and UI/Sound Design elements using this event system and use the locator as a bridge to the connect them. By doing it this way, we don't need to directly edit the PickUpController class to implement animations or sound effects when the player picks up or throws objects. Alongside this, any variables that need to get edited, such as the movespeed and throw force within the player controller classes, are available within the editor. This means that whoever is working on the game design do not need to open up the class to edit any variables that need tweaking. This also means they can iterate faster, overall improving the speed at which the game is made!
 
 ### Sjofn Quist
 Since MS2 I contributed a good chunk of the level design, asset implementation/set dressing, UI implementation such as the Hand UI, the Dialog Box UI, The Title and Transition Scene UI, applying textures to these objects, and implementing some audio such as the background music and phsyics object pick up related sounds liked dropping, throwing, and grabbing items. Alongside this, I also handled the variation between levels, changing which NPCS assign tasks and the dialog they say and where they are in the scene. There wasn't a lot of coding outside of the animation support regarding the hands and adding code for the audio, which was all contained within a new HandAnimationManager class and the PickUpController class.
